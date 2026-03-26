@@ -1,0 +1,7 @@
+{
+  "name": "Classy Missy",
+  "description": "An elegant women's fashion e-commerce store located in Patna, offering a curated collection of western wear, Indian wear, and accessories.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
