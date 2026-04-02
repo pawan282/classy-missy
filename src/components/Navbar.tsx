@@ -70,7 +70,7 @@ export default function Navbar() {
          <div className="hidden md:flex items-center space-x-4">
 
   {/* CALL */}
-  <a href="tel:+919999999999">
+  <a href="tel:8709342835">
     <img
       src="/images/call.jpg"
       alt="Call"
@@ -79,7 +79,7 @@ export default function Navbar() {
   </a>
   {/* INSTAGRAM */}
   <a
-    href="https://instagram.com/yourusername"
+    href="https://www.instagram.com/classymissy952?igsh=MWllNzRvYm1rd2l2cg=="
     target="_blank"
     rel="noopener noreferrer"
   >
