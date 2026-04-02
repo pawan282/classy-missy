@@ -16,12 +16,13 @@ export default function Shop() {
   useEffect(() => {
     // Mock data for now
     const mockProducts = [
-      { _id: "1", name: "Oversized Cotton T-Shirt", price: 1299, category: "Western Wear", images: ["https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&q=80&w=400"] },
+      { _id: "1", name: "Oversized Cotton T-Shirt", price: 1299, category: "Western Wear", images: ["https://www.thelabelbar.com/_next/image?url=https%3A%2F%2Fthelabelbar.s3.ap-south-1.amazonaws.com%2Fupload-dir%2FTLBTLB0991.jpg&w=1080&q=100"] },
       { _id: "2", name: "Floral Summer Dress", price: 2499, category: "Western Wear", images: ["https://www.vastranand.in/cdn/shop/files/2_b46fa9ab-1f2b-4128-b8b0-afb513d90588.jpg?v=1743075009&width=1080"] },
-      { _id: "3", name: "Handcrafted Jhumkas", price: 899, category: "Jewelry", images: ["https://images.unsplash.com/photo-1535633302704-b029239597dd?auto=format&fit=crop&q=80&w=400"] },
+      { _id: "3", name: "Handcrafted Jhumkas", price: 899, category: "Jewelry", images: ["https://shop.southindiajewels.com/wp-content/uploads/2023/12/Traditional-Handmade-Beaded-Mix-Jhumkas.jpg"] },
       { _id: "4", name: "Baggy High-Waist Jeans", price: 1899, category: "Western Wear", images: ["https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&q=80&w=400"] },
       { _id: "5", name: "Cotton Chikankari Kurta", price: 3299, category: "Indian Wear", images: ["https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&q=80&w=400"] },
       { _id: "6", name: "Block Heel Sandals", price: 1599, category: "Footwear", images: ["https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&q=80&w=400"] },
+     
       { _id: "7", name: "Leather Shoulder Bag", price: 2999, category: "Bags", images: ["https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&q=80&w=400"] },
       { _id: "8", name: "Retro Sunglasses", price: 799, category: "Sunglasses", images: ["https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&q=80&w=400"] },
     ];
@@ -137,3 +138,4 @@ export default function Shop() {
     </div>
   );
 }
+
